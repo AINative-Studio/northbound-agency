@@ -28,7 +28,7 @@ export const metadata: Metadata = {
     'semantic search projects',
     'media automation portfolio',
   ],
-  authors: [{ name: 'Northbound Studio', url: 'https://northboundstudio.co' }],
+  authors: [{ name: 'Northbound Studio', url: 'https://northboundstudios.co' }],
   creator: 'Northbound Studio',
   publisher: 'Northbound Studio',
   category: 'Portfolio',
@@ -53,7 +53,7 @@ export const metadata: Metadata = {
     siteName: 'Northbound Studio',
     images: [
       {
-        url: 'https://northboundstudio.co/og-work.jpg',
+        url: 'https://northboundstudios.co/og-work.jpg',
         width: 1200,
         height: 630,
         alt: 'Northbound Studio AI Projects Portfolio',
@@ -65,7 +65,7 @@ export const metadata: Metadata = {
     title: 'Our Work | AI Projects Portfolio & Case Studies - Northbound Studio',
     description: 'AI-powered media applications and intelligent systems delivering measurable results for streaming platforms, studios, publishers, and creator networks.',
     creator: '@northboundstudio',
-    images: ['https://northboundstudio.co/og-work.jpg'],
+    images: ['https://northboundstudios.co/og-work.jpg'],
   },
 };
 
@@ -127,20 +127,20 @@ export default function WorkPage() {
       position: index + 1,
       item: {
         '@type': 'CreativeWork',
-        '@id': `https://northboundstudio.co/work#project-${index + 1}`,
+        '@id': `https://northboundstudios.co/work#project-${index + 1}`,
         name: study.title,
         headline: study.title,
         description: study.solution,
         abstract: study.problem,
         creator: {
           '@type': 'Organization',
-          '@id': 'https://northboundstudio.co/#organization',
+          '@id': 'https://northboundstudios.co/#organization',
           name: 'Northbound Studio',
-          url: 'https://northboundstudio.co',
+          url: 'https://northboundstudios.co',
         },
         provider: {
           '@type': 'Organization',
-          '@id': 'https://northboundstudio.co/#organization',
+          '@id': 'https://northboundstudios.co/#organization',
           name: 'Northbound Studio',
         },
         about: {
@@ -184,13 +184,13 @@ export default function WorkPage() {
         '@type': 'ListItem',
         position: 1,
         name: 'Home',
-        item: 'https://northboundstudio.co',
+        item: 'https://northboundstudios.co',
       },
       {
         '@type': 'ListItem',
         position: 2,
         name: 'Our Work',
-        item: 'https://northboundstudio.co/work',
+        item: 'https://northboundstudios.co/work',
       },
     ],
   };

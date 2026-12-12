@@ -11,7 +11,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: 'AI Media Production & AI Content Creation Services | Northbound Studio',
     description: 'AI-powered content discovery, automated tagging, and intelligent recommendations for studios, networks, and streaming platforms.',
-    url: 'https://northboundstudio.co/services/media-ai',
+    url: 'https://northboundstudios.co/services/media-ai',
     type: 'website',
   },
   twitter: {
@@ -83,19 +83,19 @@ export default function MediaAIPage() {
         '@type': 'ListItem',
         position: 1,
         name: 'Home',
-        item: 'https://northboundstudio.co',
+        item: 'https://northboundstudios.co',
       },
       {
         '@type': 'ListItem',
         position: 2,
         name: 'Services',
-        item: 'https://northboundstudio.co/services',
+        item: 'https://northboundstudios.co/services',
       },
       {
         '@type': 'ListItem',
         position: 3,
         name: 'Media + AI Systems',
-        item: 'https://northboundstudio.co/services/media-ai',
+        item: 'https://northboundstudios.co/services/media-ai',
       },
     ],
   };
@@ -103,17 +103,17 @@ export default function MediaAIPage() {
   const serviceSchema = {
     '@context': 'https://schema.org',
     '@type': 'ProfessionalService',
-    '@id': 'https://northboundstudio.co/services/media-ai#service',
+    '@id': 'https://northboundstudios.co/services/media-ai#service',
     name: 'Media + AI Systems',
     description: 'Intelligent media infrastructure for studios, networks, and streaming platforms. AI-powered content discovery, automated metadata generation, recommendation engines, and audience analytics.',
     provider: {
       '@type': 'Organization',
-      '@id': 'https://northboundstudio.co/#organization',
+      '@id': 'https://northboundstudios.co/#organization',
       name: 'Northbound Studio',
     },
     serviceType: 'AI media production',
     areaServed: 'US',
-    url: 'https://northboundstudio.co/services/media-ai',
+    url: 'https://northboundstudios.co/services/media-ai',
     hasOfferCatalog: {
       '@type': 'OfferCatalog',
       name: 'Media AI Services',

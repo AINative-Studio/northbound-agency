@@ -27,7 +27,7 @@ export const metadata: Metadata = {
     title: 'Paid Ads + SEO Performance Acceleration | Northbound Studio',
     description: 'Strategic paid media and search systems that attract qualified demand and connect it to conversion infrastructure built to scale.',
     type: 'website',
-    url: 'https://northboundstudio.co/ads-seo',
+    url: 'https://northboundstudios.co/ads-seo',
     images: [
       {
         url: '/og-image.png',
@@ -54,7 +54,7 @@ const professionalServiceSchema = {
   provider: {
     '@type': 'Organization',
     name: 'Northbound Studio',
-    url: 'https://northboundstudio.co',
+    url: 'https://northboundstudios.co',
   },
   serviceType: 'Performance Marketing & SEO',
   areaServed: 'Worldwide',
@@ -78,13 +78,13 @@ const breadcrumbSchema = {
       '@type': 'ListItem',
       position: 1,
       name: 'Home',
-      item: 'https://northboundstudio.co',
+      item: 'https://northboundstudios.co',
     },
     {
       '@type': 'ListItem',
       position: 2,
       name: 'Ads + SEO',
-      item: 'https://northboundstudio.co/ads-seo',
+      item: 'https://northboundstudios.co/ads-seo',
     },
   ],
 }

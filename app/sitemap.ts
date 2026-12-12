@@ -2,7 +2,7 @@
  * Dynamic Sitemap Generation for Northbound Studio
  *
  * Generates XML sitemap for SEO optimization
- * Accessible at: https://northboundstudio.co/sitemap.xml
+ * Accessible at: https://northboundstudios.co/sitemap.xml
  *
  * Priority Guidelines:
  * - 1.0: Homepage (highest priority)
@@ -21,7 +21,7 @@
 import { MetadataRoute } from 'next';
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  const baseUrl = 'https://northboundstudio.co';
+  const baseUrl = 'https://northboundstudios.co';
   const lastModified = new Date();
 
   return [

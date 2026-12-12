@@ -80,7 +80,7 @@ describe('Homepage Metadata', () => {
     });
 
     it('should have canonical URL', () => {
-      expect(metadata.alternates?.canonical).toBe('https://northboundstudio.co');
+      expect(metadata.alternates?.canonical).toBe('https://northboundstudios.co');
     });
   });
 
@@ -89,7 +89,7 @@ describe('Homepage Metadata', () => {
       expect(metadata.openGraph).toBeDefined();
       expect(metadata.openGraph?.title).toBe('Northbound Studio | AI-Native Digital Media Agency');
       expect(metadata.openGraph?.description).toContain('AI-native digital agency');
-      expect(metadata.openGraph?.url).toBe('https://northboundstudio.co');
+      expect(metadata.openGraph?.url).toBe('https://northboundstudios.co');
       expect(metadata.openGraph?.siteName).toBe('Northbound Studio');
       expect(metadata.openGraph?.type).toBe('website');
       expect(metadata.openGraph?.locale).toBe('en_US');
@@ -156,7 +156,7 @@ describe('Schema.org Structured Data', () => {
       expect(schema['@context']).toBe('https://schema.org');
       expect(schema['@type']).toBe('Organization');
       expect(schema.name).toBe('Northbound Studio');
-      expect(schema.url).toBe('https://northboundstudio.co');
+      expect(schema.url).toBe('https://northboundstudios.co');
       expect(schema.logo).toContain('logo.png');
       expect(schema.description).toContain('AI-native digital agency');
     });
@@ -247,9 +247,9 @@ describe('Schema.org Structured Data', () => {
       const schema = JSON.parse(localBusinessScript!.innerHTML);
       expect(schema['@context']).toBe('https://schema.org');
       expect(schema['@type']).toBe('LocalBusiness');
-      expect(schema['@id']).toBe('https://northboundstudio.co');
+      expect(schema['@id']).toBe('https://northboundstudios.co');
       expect(schema.name).toBe('Northbound Studio');
-      expect(schema.url).toBe('https://northboundstudio.co');
+      expect(schema.url).toBe('https://northboundstudios.co');
     });
 
     it('should have LocalBusiness contact information', () => {
@@ -328,7 +328,7 @@ describe('Schema.org Structured Data', () => {
       expect(schema['@context']).toBe('https://schema.org');
       expect(schema['@type']).toBe('WebSite');
       expect(schema.name).toBe('Northbound Studio');
-      expect(schema.url).toBe('https://northboundstudio.co');
+      expect(schema.url).toBe('https://northboundstudios.co');
     });
 
     it('should have WebSite description', () => {

@@ -8,7 +8,7 @@ import Script from 'next/script';
 const inter = Inter({ subsets: ['latin'] });
 
 export const metadata: Metadata = {
-  metadataBase: new URL('https://northboundstudio.co'),
+  metadataBase: new URL('https://northboundstudios.co'),
   title: 'Northbound Studio - AI-Powered Digital Agency',
   description: 'Next-generation digital agency specializing in AI-powered applications, intelligent automation, and custom web development. We build intelligent digital solutions.',
   manifest: '/manifest.json',

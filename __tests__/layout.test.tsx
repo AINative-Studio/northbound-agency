@@ -75,7 +75,7 @@ describe('Root Layout Metadata', () => {
 
     it('should use production URL for metadataBase', () => {
       expect(metadata.metadataBase).toBeInstanceOf(URL);
-      expect(metadata.metadataBase?.toString()).toBe('https://northboundstudio.co/');
+      expect(metadata.metadataBase?.toString()).toBe('https://northboundstudios.co/');
     });
 
     it('should use HTTPS protocol', () => {
@@ -83,7 +83,7 @@ describe('Root Layout Metadata', () => {
     });
 
     it('should use correct hostname', () => {
-      expect(metadata.metadataBase?.hostname).toBe('northboundstudio.co');
+      expect(metadata.metadataBase?.hostname).toBe('northboundstudios.co');
     });
   });
 
@@ -174,31 +174,31 @@ describe('Root Layout Metadata', () => {
       // Test URL resolution
       const testPath = '/services';
       const resolvedUrl = new URL(testPath, base);
-      expect(resolvedUrl.toString()).toBe('https://northboundstudio.co/services');
+      expect(resolvedUrl.toString()).toBe('https://northboundstudios.co/services');
     });
 
     it('should handle root path correctly', () => {
       const base = metadata.metadataBase;
       const rootUrl = new URL('/', base!);
-      expect(rootUrl.toString()).toBe('https://northboundstudio.co/');
+      expect(rootUrl.toString()).toBe('https://northboundstudios.co/');
     });
 
     it('should handle paths with trailing slashes', () => {
       const base = metadata.metadataBase;
       const urlWithSlash = new URL('/about/', base!);
-      expect(urlWithSlash.toString()).toBe('https://northboundstudio.co/about/');
+      expect(urlWithSlash.toString()).toBe('https://northboundstudios.co/about/');
     });
 
     it('should handle nested paths correctly', () => {
       const base = metadata.metadataBase;
       const nestedPath = new URL('/services/web-development', base!);
-      expect(nestedPath.toString()).toBe('https://northboundstudio.co/services/web-development');
+      expect(nestedPath.toString()).toBe('https://northboundstudios.co/services/web-development');
     });
 
     it('should handle query parameters in URLs', () => {
       const base = metadata.metadataBase;
       const urlWithQuery = new URL('/search?q=ai', base!);
-      expect(urlWithQuery.toString()).toBe('https://northboundstudio.co/search?q=ai');
+      expect(urlWithQuery.toString()).toBe('https://northboundstudios.co/search?q=ai');
     });
   });
 

@@ -41,7 +41,7 @@ describe('AI Apps Service Page - Metadata', () => {
     });
 
     it('should have correct OpenGraph URL', () => {
-      expect(metadata.openGraph?.url).toBe('https://northboundstudio.co/services/ai-apps');
+      expect(metadata.openGraph?.url).toBe('https://northboundstudios.co/services/ai-apps');
     });
 
     it('should have OpenGraph type set to website', () => {
@@ -138,7 +138,7 @@ describe('AI Apps Service Page - Schema.org Markup', () => {
       if (serviceScript && serviceScript.textContent) {
         const schema = JSON.parse(serviceScript.textContent);
         expect(schema.provider).toBeDefined();
-        expect(schema.provider['@id']).toBe('https://northboundstudio.co/#organization');
+        expect(schema.provider['@id']).toBe('https://northboundstudios.co/#organization');
       }
     });
 
@@ -180,7 +180,7 @@ describe('AI Apps Service Page - Schema.org Markup', () => {
 
       if (serviceScript && serviceScript.textContent) {
         const schema = JSON.parse(serviceScript.textContent);
-        expect(schema.url).toBe('https://northboundstudio.co/services/ai-apps');
+        expect(schema.url).toBe('https://northboundstudios.co/services/ai-apps');
       }
     });
   });

@@ -8,12 +8,12 @@ export const contactPageSchema = {
   '@type': 'ContactPage',
   name: 'Contact Northbound Studio - AI Development & Digital Media Agency',
   description: 'Get in touch with Northbound Studio for AI development, custom web applications, and intelligent automation services. Based in South Africa, serving clients globally.',
-  url: 'https://northboundstudio.co/contact',
+  url: 'https://northboundstudios.co/contact',
   mainEntity: {
     '@type': 'Organization',
     name: 'Northbound Studio',
-    url: 'https://northboundstudio.co',
-    logo: 'https://northboundstudio.co/logo.png',
+    url: 'https://northboundstudios.co',
+    logo: 'https://northboundstudios.co/logo.png',
     areaServed: ['ZA', 'Global'],
     contactPoint: {
       '@type': 'ContactPoint',
@@ -33,11 +33,11 @@ export const contactPageSchema = {
 export const localBusinessSchema = {
   '@context': 'https://schema.org',
   '@type': 'LocalBusiness',
-  '@id': 'https://northboundstudio.co',
+  '@id': 'https://northboundstudios.co',
   name: 'Northbound Studio',
-  image: 'https://northboundstudio.co/logo.png',
+  image: 'https://northboundstudios.co/logo.png',
   description: 'Leading AI-native digital agency specializing in custom AI applications, RAG chatbots, and intelligent media systems for the entertainment industry.',
-  url: 'https://northboundstudio.co',
+  url: 'https://northboundstudios.co',
   email: 'hello@ainative.studio',
   address: {
     '@type': 'PostalAddress',

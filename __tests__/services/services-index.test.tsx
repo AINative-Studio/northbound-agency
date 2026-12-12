@@ -33,7 +33,7 @@ describe('Services Index Page - Metadata', () => {
     });
 
     it('should have correct OpenGraph URL', () => {
-      expect(metadata.openGraph?.url).toBe('https://northboundstudio.co/services');
+      expect(metadata.openGraph?.url).toBe('https://northboundstudios.co/services');
     });
 
     it('should have OpenGraph type set to website', () => {
@@ -87,7 +87,7 @@ describe('Services Index Page - Schema.org Markup', () => {
         const schema = JSON.parse(orgScript.textContent);
         expect(schema['@type']).toBe('Organization');
         expect(schema.name).toBe('Northbound Studio');
-        expect(schema.url).toBe('https://northboundstudio.co');
+        expect(schema.url).toBe('https://northboundstudios.co');
       }
     });
   });
@@ -173,7 +173,7 @@ describe('Services Index Page - Schema.org Markup', () => {
           (item: any) => item.itemOffered.name === 'AI App Development'
         );
         expect(aiAppService).toBeDefined();
-        expect(aiAppService.itemOffered.url).toBe('https://northboundstudio.co/services/ai-apps');
+        expect(aiAppService.itemOffered.url).toBe('https://northboundstudios.co/services/ai-apps');
       }
     });
 
@@ -190,7 +190,7 @@ describe('Services Index Page - Schema.org Markup', () => {
           (item: any) => item.itemOffered.name === 'Web Development'
         );
         expect(webDevService).toBeDefined();
-        expect(webDevService.itemOffered.url).toBe('https://northboundstudio.co/services/web-dev');
+        expect(webDevService.itemOffered.url).toBe('https://northboundstudios.co/services/web-dev');
       }
     });
 
@@ -207,7 +207,7 @@ describe('Services Index Page - Schema.org Markup', () => {
           (item: any) => item.itemOffered.name === 'Media + AI Systems'
         );
         expect(mediaAIService).toBeDefined();
-        expect(mediaAIService.itemOffered.url).toBe('https://northboundstudio.co/services/media-ai');
+        expect(mediaAIService.itemOffered.url).toBe('https://northboundstudios.co/services/media-ai');
       }
     });
   });

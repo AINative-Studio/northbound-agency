@@ -14,7 +14,7 @@ import { MetadataRoute } from 'next'
 /**
  * Base URL for the Northbound Studio website
  */
-const BASE_URL = 'https://northboundstudio.co'
+const BASE_URL = 'https://northboundstudios.co'
 
 /**
  * Routes that should be blocked from search engine indexing

@@ -22,7 +22,7 @@ describe('Contact Page Metadata', () => {
     expect(metadata.openGraph?.description).toContain('AI development');
     expect(metadata.openGraph?.description).toContain('Free 30-minute consultation');
     expect(metadata.openGraph?.type).toBe('website');
-    expect(metadata.openGraph?.url).toBe('https://northboundstudio.co/contact');
+    expect(metadata.openGraph?.url).toBe('https://northboundstudios.co/contact');
   });
 
   it('should have Twitter Card metadata with correct properties', () => {
