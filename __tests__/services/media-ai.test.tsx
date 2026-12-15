@@ -41,7 +41,7 @@ describe('Media AI Service Page - Metadata', () => {
     });
 
     it('should have correct OpenGraph URL', () => {
-      expect(metadata.openGraph?.url).toBe('https://northboundstudio.co/services/media-ai');
+      expect(metadata.openGraph?.url).toBe('https://northboundstudios.co/services/media-ai');
     });
 
     it('should have OpenGraph type set to website', () => {
@@ -138,7 +138,7 @@ describe('Media AI Service Page - Schema.org Markup', () => {
       if (serviceScript && serviceScript.textContent) {
         const schema = JSON.parse(serviceScript.textContent);
         expect(schema.provider).toBeDefined();
-        expect(schema.provider['@id']).toBe('https://northboundstudio.co/#organization');
+        expect(schema.provider['@id']).toBe('https://northboundstudios.co/#organization');
       }
     });
 
@@ -180,7 +180,7 @@ describe('Media AI Service Page - Schema.org Markup', () => {
 
       if (serviceScript && serviceScript.textContent) {
         const schema = JSON.parse(serviceScript.textContent);
-        expect(schema.url).toBe('https://northboundstudio.co/services/media-ai');
+        expect(schema.url).toBe('https://northboundstudios.co/services/media-ai');
       }
     });
   });

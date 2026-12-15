@@ -11,7 +11,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: 'Custom AI Application Development & Enterprise AI Solutions | Northbound Studio',
     description: 'Build custom AI applications with RAG systems, chatbots, and intelligent automation. Enterprise AI solutions tailored for media and entertainment companies.',
-    url: 'https://northboundstudio.co/services/ai-apps',
+    url: 'https://northboundstudios.co/services/ai-apps',
     type: 'website',
   },
   twitter: {
@@ -64,19 +64,19 @@ export default function AIAppsPage() {
         '@type': 'ListItem',
         position: 1,
         name: 'Home',
-        item: 'https://northboundstudio.co',
+        item: 'https://northboundstudios.co',
       },
       {
         '@type': 'ListItem',
         position: 2,
         name: 'Services',
-        item: 'https://northboundstudio.co/services',
+        item: 'https://northboundstudios.co/services',
       },
       {
         '@type': 'ListItem',
         position: 3,
         name: 'AI App Development',
-        item: 'https://northboundstudio.co/services/ai-apps',
+        item: 'https://northboundstudios.co/services/ai-apps',
       },
     ],
   };
@@ -84,17 +84,17 @@ export default function AIAppsPage() {
   const serviceSchema = {
     '@context': 'https://schema.org',
     '@type': 'ProfessionalService',
-    '@id': 'https://northboundstudio.co/services/ai-apps#service',
+    '@id': 'https://northboundstudios.co/services/ai-apps#service',
     name: 'Custom AI Application Development',
     description: 'Enterprise AI solutions including RAG systems, conversational AI, chatbots, and intelligent automation tailored for media and entertainment companies.',
     provider: {
       '@type': 'Organization',
-      '@id': 'https://northboundstudio.co/#organization',
+      '@id': 'https://northboundstudios.co/#organization',
       name: 'Northbound Studio',
     },
     serviceType: 'Custom AI application development',
     areaServed: 'US',
-    url: 'https://northboundstudio.co/services/ai-apps',
+    url: 'https://northboundstudios.co/services/ai-apps',
     hasOfferCatalog: {
       '@type': 'OfferCatalog',
       name: 'AI Development Services',

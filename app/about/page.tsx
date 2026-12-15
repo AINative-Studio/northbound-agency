@@ -24,7 +24,7 @@ export const metadata: Metadata = {
     'AI development team',
     'digital transformation experts',
   ],
-  authors: [{ name: 'Northbound Studio', url: 'https://northboundstudio.co' }],
+  authors: [{ name: 'Northbound Studio', url: 'https://northboundstudios.co' }],
   creator: 'Northbound Studio',
   publisher: 'Northbound Studio',
   category: 'Technology',
@@ -91,17 +91,17 @@ export default function AboutPage() {
   const organizationSchema = {
     '@context': 'https://schema.org',
     '@type': 'Organization',
-    '@id': 'https://northboundstudio.co/#organization',
+    '@id': 'https://northboundstudios.co/#organization',
     name: 'Northbound Studio',
     alternateName: 'Northbound Studio Studio',
-    url: 'https://northboundstudio.co',
+    url: 'https://northboundstudios.co',
     logo: {
       '@type': 'ImageObject',
-      url: 'https://northboundstudio.co/logo.png',
+      url: 'https://northboundstudios.co/logo.png',
       width: '600',
       height: '600',
     },
-    image: 'https://northboundstudio.co/logo.png',
+    image: 'https://northboundstudios.co/logo.png',
     description: 'Next-generation digital studio built at the intersection of artificial intelligence, entertainment, and culture. We build intelligent media systems for media companies and creators.',
     foundingDate: '2024',
     slogan: 'Building the future of media, entertainment, and culture through intelligent systems',
@@ -202,10 +202,10 @@ export default function AboutPage() {
   const teamSchema = {
     '@context': 'https://schema.org',
     '@type': 'Organization',
-    '@id': 'https://northboundstudio.co/#team',
+    '@id': 'https://northboundstudios.co/#team',
     name: 'Northbound Studio Team',
     parentOrganization: {
-      '@id': 'https://northboundstudio.co/#organization',
+      '@id': 'https://northboundstudios.co/#organization',
     },
     description: 'Expert team specializing in AI systems engineering, cultural intelligence, and digital product development',
     memberOf: {

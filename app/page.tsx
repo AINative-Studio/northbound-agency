@@ -28,7 +28,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: 'Northbound Studio | AI-Native Digital Media Agency',
     description: 'Leading AI-native digital agency specializing in custom AI applications, RAG chatbots, and intelligent media systems for the entertainment industry.',
-    url: 'https://northboundstudio.co',
+    url: 'https://northboundstudios.co',
     siteName: 'Northbound Studio',
     images: [
       {
@@ -60,7 +60,7 @@ export const metadata: Metadata = {
     },
   },
   alternates: {
-    canonical: 'https://northboundstudio.co',
+    canonical: 'https://northboundstudios.co',
   },
 };
 
@@ -70,8 +70,8 @@ function StructuredData() {
     '@context': 'https://schema.org',
     '@type': 'Organization',
     name: 'Northbound Studio',
-    url: 'https://northboundstudio.co',
-    logo: 'https://northboundstudio.co/logo.png',
+    url: 'https://northboundstudios.co',
+    logo: 'https://northboundstudios.co/logo.png',
     description: 'Leading AI-native digital agency specializing in custom AI applications, RAG chatbots, and intelligent media systems for the entertainment industry.',
     foundingDate: '2024',
     founder: {
@@ -86,7 +86,7 @@ function StructuredData() {
       '@type': 'ContactPoint',
       contactType: 'Customer Service',
       email: 'hello@northboundstudios.co',
-      url: 'https://northboundstudio.co/contact'
+      url: 'https://northboundstudios.co/contact'
     },
     sameAs: [
       'https://twitter.com/northboundstudio',
@@ -149,13 +149,13 @@ function StructuredData() {
   const localBusinessSchema = {
     '@context': 'https://schema.org',
     '@type': 'LocalBusiness',
-    '@id': 'https://northboundstudio.co',
+    '@id': 'https://northboundstudios.co',
     name: 'Northbound Studio',
-    image: 'https://northboundstudio.co/logo.png',
+    image: 'https://northboundstudios.co/logo.png',
     description: 'Leading AI-native digital agency specializing in custom AI applications, RAG chatbots, and intelligent media systems for the entertainment industry.',
-    url: 'https://northboundstudio.co',
+    url: 'https://northboundstudios.co',
     telephone: '+1-XXX-XXX-XXXX',
-    email: 'hello@northboundstudio.co',
+    email: 'hello@northboundstudios.co',
     address: {
       '@type': 'PostalAddress',
       addressCountry: 'US'
@@ -188,13 +188,13 @@ function StructuredData() {
     '@context': 'https://schema.org',
     '@type': 'WebSite',
     name: 'Northbound Studio',
-    url: 'https://northboundstudio.co',
+    url: 'https://northboundstudios.co',
     description: 'AI-native digital agency building custom AI applications, RAG chatbots, and intelligent media systems for entertainment and media companies.',
     potentialAction: {
       '@type': 'SearchAction',
       target: {
         '@type': 'EntryPoint',
-        urlTemplate: 'https://northboundstudio.co/search?q={search_term_string}'
+        urlTemplate: 'https://northboundstudios.co/search?q={search_term_string}'
       },
       'query-input': 'required name=search_term_string'
     }

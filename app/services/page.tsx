@@ -11,7 +11,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: 'Services - AI & Digital Media Solutions | Northbound Studio',
     description: 'AI-native digital media agency offering custom AI applications, modern web development, and intelligent media systems for entertainment companies.',
-    url: 'https://northboundstudio.co/services',
+    url: 'https://northboundstudios.co/services',
     type: 'website',
   },
   twitter: {
@@ -118,9 +118,9 @@ export default function ServicesPage() {
   const organizationSchema = {
     '@context': 'https://schema.org',
     '@type': 'Organization',
-    '@id': 'https://northboundstudio.co/#organization',
+    '@id': 'https://northboundstudios.co/#organization',
     name: 'Northbound Studio',
-    url: 'https://northboundstudio.co',
+    url: 'https://northboundstudios.co',
     description: 'AI-native digital media agency building intelligent systems for media and entertainment companies',
     address: {
       '@type': 'PostalAddress',
@@ -138,13 +138,13 @@ export default function ServicesPage() {
         '@type': 'ListItem',
         position: 1,
         name: 'Home',
-        item: 'https://northboundstudio.co',
+        item: 'https://northboundstudios.co',
       },
       {
         '@type': 'ListItem',
         position: 2,
         name: 'Services',
-        item: 'https://northboundstudio.co/services',
+        item: 'https://northboundstudios.co/services',
       },
     ],
   };
@@ -152,10 +152,10 @@ export default function ServicesPage() {
   const serviceSchema = {
     '@context': 'https://schema.org',
     '@type': 'ProfessionalService',
-    '@id': 'https://northboundstudio.co/services#professional-service',
+    '@id': 'https://northboundstudios.co/services#professional-service',
     name: 'Northbound Studio Services',
     provider: {
-      '@id': 'https://northboundstudio.co/#organization',
+      '@id': 'https://northboundstudios.co/#organization',
     },
     serviceType: ['AI Application Development', 'Web Development', 'Media AI Systems'],
     areaServed: 'US',
@@ -169,7 +169,7 @@ export default function ServicesPage() {
             '@type': 'Service',
             name: 'AI App Development',
             description: 'Custom AI applications, RAG systems, chatbots, and intelligent automation',
-            url: 'https://northboundstudio.co/services/ai-apps',
+            url: 'https://northboundstudios.co/services/ai-apps',
           },
         },
         {
@@ -178,7 +178,7 @@ export default function ServicesPage() {
             '@type': 'Service',
             name: 'Web Development',
             description: 'High-performance, modern web platforms built with Next.js and cutting-edge technologies',
-            url: 'https://northboundstudio.co/services/web-dev',
+            url: 'https://northboundstudios.co/services/web-dev',
           },
         },
         {
@@ -187,7 +187,7 @@ export default function ServicesPage() {
             '@type': 'Service',
             name: 'Media + AI Systems',
             description: 'Intelligent media infrastructure for content discovery and audience engagement',
-            url: 'https://northboundstudio.co/services/media-ai',
+            url: 'https://northboundstudios.co/services/media-ai',
           },
         },
       ],

@@ -9,7 +9,7 @@ export const metadata: Metadata = {
     title: 'Contact Northbound Studio Cape Town | AI Development & Digital Media Agency',
     description: 'Contact Northbound Studio in Cape Town for AI development, custom web applications, and intelligent automation. Free 30-minute consultation. We respond within 24 hours.',
     type: 'website',
-    url: 'https://northboundstudio.co/contact',
+    url: 'https://northboundstudios.co/contact',
   },
   twitter: {
     card: 'summary_large_image',
